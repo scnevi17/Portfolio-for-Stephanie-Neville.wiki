@@ -18,5 +18,7 @@ I uploaded the script that I will use to remove the stop words from my aligned t
 
 ##Portfolio 3
 For Portfolio 3, I have uploaded my working topic modelling script that I will run on my aligned text (alignedtext.sc). I have decided to approach this project using topic modelling because I am interested in seeing the patterns of words in both of the texts. 
+
 First, I want to look at the two texts in conjunction with one another to see if there are any patterns in the presentation of these historical facts in the "Chronicle." For example, is the composition formulaic, or was each event recorded as a separate entity? This could also give me insight into the number of voices that went into the composition. For example, if there are two strong patterns of presentation for similar types of events, this could indicate that there were two people (at least) that played a large role in its creation. 
+
 Second, I want to compare the patterns between these two manuscripts. As they are both from the same century, I do not expect to find vast differences in this are. However, any such differences could provide insight into variations in the historiography of each of the manuscripts as well as variations in the geographic dialects that could have been involved in the transmission of each of these texts.
