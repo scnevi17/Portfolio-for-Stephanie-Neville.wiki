@@ -17,7 +17,7 @@ I uploaded the script that I will use to align my texts (alignedtext.sc). There 
 I uploaded the script that I will use to remove the stop words from my aligned text (stoplist2.txt). I got this list by finding the distinct words between my two manuscripts and removing the most frequent ones. I also have a list that I can use to remove only the numbers from my texts (NumberList.txt). These numbers also appear in my stop list.
 
 ##Portfolio 3
-For Portfolio 3, I have uploaded my working topic modelling script that I will run on my aligned text (alignedtext.sc). I have decided to approach this project using topic modelling because I am interested in seeing the patterns of words in both of the texts. 
+For Portfolio 3, I have uploaded my results from topic modeling (Results1.txt and Results2.txt).
 
 First, I want to look at the two texts in conjunction with one another to see if there are any patterns in the presentation of these historical facts in the "Chronicle." For example, is the composition formulaic, or was each event recorded as a separate entity? This could also give me insight into the number of voices that went into the composition. For example, if there are two strong patterns of presentation for similar types of events, this could indicate that there were two people (at least) that played a large role in its creation. 
 
