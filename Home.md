@@ -1,25 +1,6 @@
 Welcome to the Portfolio-for-Stephanie-Neville wiki!
 
-##Portfolio 2
-
-For this portfolio submission I first uploaded a script (collecttextscript.sc) that collected the non-XML text from my XML editions of each of my Jerome manuscripts. This way I can look at the text without the various tags I used when marking up the manuscripts.
-
-Next, I uploaded a .txt file of each of the manuscript texts (parsedGeneva49.txt and parsedStGallen298.txt) after I ran that initial scripts on them, leaving only the non-XML text available.
-
-I also uploaded two files (StGallenCells and Geneva49Cells) that I got after running the collecttextscript. These files represent the individual cells from each of the manuscripts. There is a line in the collecttextscript that I intended to use to remove the empty cells, or the spatia, from the texts, but it does not fully run at this time. Thus, the collecttextscript needs a bit of adjusting, and I will re-run this script on my full texts once I accomplish this. However, in the meantime, I can still use the folders containing all of the cells, which I created using the collecttextscript with that non-readable line extracted.
-
-I also uploaded a script that allowed me to find the distinct words in a document and then send those distinct words to Perseus in order to find the lexicon entries for each (morphology.sc). I had a document where I saved the non-XML text from both of my manuscripts, which is also saved in my portfolio for reference as a .txt file. I ran this script on the file with materials from both manuscripts.
-
-Next, I uploaded a .csv file for the results from Perseus (OrganizedLexicon2mss.csv) that included the distinct words between both manuscripts and the lexicon entry for each. Each entry is located on a separate line in the file.
-
-I uploaded the script that I will use to align my texts (alignedtext.sc). There is a small piece that I am missing at this time, but it is close to completion. This text will align each of the texts sans XML tags with the parsed results I received from Perseus. 
-
-I uploaded the script that I will use to remove the stop words from my aligned text (stoplist2.txt). I got this list by finding the distinct words between my two manuscripts and removing the most frequent ones. I also have a list that I can use to remove only the numbers from my texts (NumberList.txt). These numbers also appear in my stop list.
-
-##Portfolio 3
-For Portfolio 3, I have uploaded my results from topic modeling (Results1.txt and Results2.txt).
-
-## Final Submission
+## Project Summary
 Scholarly question: What do variations between the two manuscripts of Jerome’s Chronicle tell us about the transmission of the text?
 
 I worked on Jerome’s Chronicle, which is a history of the western world from the time of Abraham up until Jerome’s own time. The work is written in Latin in a tabular format in which the names of the civilizations discussed are listed at the top of each column with the corresponding rulers and events listed underneath. As the work progresses, there are fewer columns, and the work culminates with only a column for the Roman Consuls, indicating that the Romans had dominated that portion of the world.  I examined the Geneva 49 and St. Gallen 298 manuscripts, both from the fifteenth-century. 
