@@ -27,4 +27,4 @@ Moving forward, I want to look at the two texts in conjunction with one another 
 
 Second, I want to compare the patterns between these two manuscripts. As they are both from the same century, I do not expect to find vast differences in this respect. However, any such differences could provide insight into variations in the historiography of each of the manuscripts as well as variations in the geographic dialects that could have been involved in the transmission of each of these texts. 
 
-Finally, I would like to continue to explore the use of the mystery that is “aliter” within these texts to see if it can provide greater insight into the transmission of the “Chronicle”.
+Finally, I would like to continue to explore the use of the mystery that is “aliter” within these texts to see if it can provide greater insight into the transmission of the “Chronicle.”
